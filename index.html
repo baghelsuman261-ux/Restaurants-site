@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Royal Feast</title>
+
+<style>
+body{margin:0;font-family:sans-serif;background:#111;color:white;scroll-behavior:smooth;}
+header{
+background:#000;padding:15px;text-align:center;position:sticky;top:0;z-index:1000;
+}
+header h1{margin:0;color:#ff4444;}
+nav a{color:white;margin:0 15px;text-decoration:none;font-weight:bold;}
+.hero{
+height:100vh;
+background:url('https://images.unsplash.com/photo-1555992336-03a23c7b20ee') center/cover;
+display:flex;align-items:center;justify-content:center;text-align:center;
+}
+.hero h2{
+font-size:3rem;background:rgba(0,0,0,.6);padding:20px;border-radius:10px;
+animation:fade 2s;
+}
+@keyframes fade{from{opacity:0;transform:translateY(40px);}to{opacity:1;transform:translateY(0);}}
+
+.section{padding:60px 20px;text-align:center;}
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;}
+.card{
+background:#222;padding:20px;border-radius:15px;transition:.3s;
+}
+.card:hover{transform:scale(1.05);background:#333;}
+
+.gallery{
+display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:15px;
+}
+.gallery img{
+width:100%;border-radius:12px;transition:.4s;
+}
+.gallery img:hover{transform:scale(1.05);}
+
+.contact input,.contact textarea{
+width:80%;padding:12px;margin:10px;border:none;border-radius:8px;
+}
+button{
+padding:12px 25px;border:none;background:#ff4444;color:white;font-size:16px;border-radius:8px;cursor:pointer;
+}
+button:hover{background:#ff0000;}
+
+footer{background:#000;padding:25px;text-align:center;margin-top:40px;}
+
+.whatsapp{
+position:fixed;bottom:20px;right:20px;background:#25d366;
+color:white;padding:15px 18px;border-radius:50%;font-size:20px;text-decoration:none;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Royal Feast</h1>
+<nav>
+<a href="#">Home</a>
+<a href="#menu">Menu</a>
+<a href="#gallery">Gallery</a>
+<a href="#booking">Booking</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<h2>Welcome to Royal Feast Restaurant</h2>
+</section>
+
+<section id="menu" class="section">
+<h2>Our Menu</h2>
+<div class="menu">
+<div class="card"><h3>Pizza</h3><p>Loaded cheese pizza</p></div>
+<div class="card"><h3>Burger</h3><p>Juicy grilled burger</p></div>
+<div class="card"><h3>Pasta</h3><p>Creamy Italian pasta</p></div>
+<div class="card"><h3>Biryani</h3><p>Spicy special biryani</p></div>
+</div>
+</section>
+
+<section id="gallery" class="section">
+<h2>Gallery</h2>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092">
+<img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c">
+<img src="https://images.unsplash.com/photo-1550547660-d9450f859349">
+<img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836">
+</div>
+</section>
+
+<section id="booking" class="section contact">
+<h2>Book a Table</h2>
+<input type="text" placeholder="Name"><br>
+<input type="date"><br>
+<input type="time"><br>
+<input type="number" placeholder="Guests"><br>
+<button>Book Now</button>
+</section>
+
+<section id="contact" class="section contact">
+<h2>Contact Us</h2>
+<input type="text" placeholder="Name"><br>
+<input type="email" placeholder="Email"><br>
+<textarea placeholder="Message"></textarea><br>
+<button>Send Message</button>
+</section>
+
+<footer>
+<p>© 2026 Royal Feast Restaurant</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/91XXXXXXXXXX">💬</a>
+
+</body>
+</html>
